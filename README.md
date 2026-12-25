@@ -1,0 +1,1 @@
+Inspects CSV-streamed pcap metadata tables to verify partition pruning predicates, returning plain text status lines even on empty input.
